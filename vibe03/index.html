@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="방향키로 미로를 누비며 점을 먹는 아케이드 미로 게임">
+    <title>PAC-MAN MAZE</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <main class="arcade-shell">
+        <header class="hud">
+            <div class="brand"><span class="brand-dot" aria-hidden="true"></span><div><p>ARCADE CLASSIC</p><h1>PAC-MAN <span>MAZE</span></h1></div></div>
+            <div class="stat"><span>SCORE</span><strong id="score">00000</strong></div>
+            <div class="stat high-score"><span>HIGH SCORE</span><strong id="high-score">00000</strong></div>
+            <div class="lives" aria-label="남은 목숨과 현재 레벨"><span>LIVES</span><strong id="lives-count">3</strong><div id="lives" class="life-icons"></div><small id="level-indicator">LEVEL 1 / 5</small></div>
+        </header>
+
+        <section class="game-stage" aria-label="팩맨 미로 게임">
+            <canvas id="game-canvas" aria-label="팩맨 미로 게임 화면"></canvas>
+            <div id="overlay" class="overlay" aria-live="polite">
+                <p id="overlay-kicker">READY!</p>
+                <strong id="overlay-title">PRESS AN ARROW KEY</strong>
+                <small id="overlay-hint">점과 파워 펠릿을 모두 먹으세요</small>
+            </div>
+        </section>
+
+        <section class="controls" aria-label="게임 조작">
+            <div class="instructions"><span class="key-hint">↑ ↓ ← →</span><span>방향키로 이동하세요</span><span class="separator">·</span><span>점 10점</span><span>파워 펠릿 50점</span></div>
+            <div class="button-row"><button id="pause-button" type="button">Ⅱ 일시정지</button><button id="new-game" type="button">↻ 새 게임</button></div>
+        </section>
+    </main>
+</body>
+</html>
